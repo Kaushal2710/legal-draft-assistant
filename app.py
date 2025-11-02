@@ -185,7 +185,7 @@ def init_session_state():
     if 'doc_path' not in st.session_state:
         st.session_state.doc_path = None
     if 'chat_manager' not in st.session_state:
-        st.session_state.chat_manager = ChatManager(AIzaSyBL03G1o4tvoVE7Y0fBZBrWJV4rf3UJiso)  # Uses AIzaSyBL03G1o4tvoVE7Y0fBZBrWJV4rf3UJiso from .env file
+        st.session_state.chat_manager = ChatManager("AIzaSyBL03G1o4tvoVE7Y0fBZBrWJV4rf3UJiso")  # Uses AIzaSyBL03G1o4tvoVE7Y0fBZBrWJV4rf3UJiso from .env file
     if 'conversation_started' not in st.session_state:
         st.session_state.conversation_started = False
     if 'all_filled' not in st.session_state:
